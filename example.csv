@@ -1,0 +1,5 @@
+platform,account,external_id,title,observed_at,views
+youtube,Demo Tech,yt-01,How Wi-Fi works,2026-12-01T09:00:00Z,180
+youtube,Demo Tech,yt-01,How Wi-Fi works,2026-12-02T09:00:00Z,240
+facebook,Demo Tech,fb-01,How Wi-Fi works,2026-12-02T09:00:00Z,350
+youtube,Demo History,yt-02,A story from the archives,2026-12-02T09:00:00Z,67
